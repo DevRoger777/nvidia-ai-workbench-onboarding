@@ -1,0 +1,45 @@
+header: "AI Workbench Live Labs"
+navbar:
+  - label: Start Here
+    children:
+      - label: "🏠 Overview"
+        target: "overview"
+        show_progress: False
+  - label: Basic Exercises
+    children: 
+      - label: "🔰 Basic 01: The Project Tab"
+        target: basic_01
+      - label: "📝 Basic 02: Creating a New Project"
+        target: basic_02
+      - label: "🔄 Basic 03: Using Git"
+        target: basic_03
+        progress: basic_03_progress
+  - label: Advanced Exercises
+    children:
+      - label: "🌐 Remote Locations"
+        target: advanced_01
+      - label: "⚡ Custom Applications"
+        target: advanced_02
+      - label: "🐳 Multi-Container Projects"
+        target: advanced_03
+  - label: Sneak Peeks
+    children:
+      - label: "⛅️ Cloud Locations with Brev"
+        target: advanced_04
+      ## INSERT HERE ##
+  - label: Extras
+    children:
+      - label: "🌐 Example Projects on GitHub"
+        target: "project_dashboard"
+        show_progress: False
+
+  - label: __hidden__
+    children:
+      - label: "Settings"
+        target: settings
+links:
+  documentation: https://docs.nvidia.com/ai-workbench/user-guide/latest/overview/introduction.html
+  about: https://www.nvidia.com/en-us/deep-learning-ai/solutions/data-science/workbench/
+  gethelp: https://forums.developer.nvidia.com/c/ai-data-science/nvidia-ai-workbench/671
+  bugs: https://github.com/NVIDIA/workbench-example-onboarding-project/issues
+  settings: settings
